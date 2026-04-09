@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Travelsy</title>
+    <meta name="description" content="A simple travel agency landing page" />
+    <Link rel="icon" href="/assets/favicon.png" />
+</head>
+
+<body>
+    <!-- navbar  -->
+    <nav class="flex flex-col shadow-sm">
+        <!-- top nav  -->
+        <div class="grid grid-cols-2 space-x-0 bg-blue-400">
+            <!-- left side  -->
+            <div class="flex bg-blue-400 text-white items-center justify-center p-4 gap-8 font-bold">
+                <span class="flex items-center gap-1"><img src="/assets/icons/Group.png">+1234567890</span>
+                <span class="flex items-center  gap-1"><img src="/assets/icons/Group (1).png">example@mail.com</span>
+            </div>
+            <!-- right side  -->
+            <div
+                class="bg-black flex items-center justify-center text-white gap-4 [clip-path:polygon(5%_0%,100%_0,100%_100%,0_100%)]">
+                <img src="/assets/icons/mdi_user.png" class="bg-white p-1 rounded-full w-8">
+                <a>Login/Register</a>
+                <hr class="h-[60%] border">
+                <img src="/assets/icons/Vector.png" class="bg-white py-1 w-7 px-2 rounded-full ">
+                <img src="/assets/icons/Vector (1).png" class="bg-white p-1 rounded-full w-8">
+                <img src="/assets/icons/Group (2).png" class="bg-white p-1 rounded-full w-8">
+                <img src="/assets/icons/Vector (2).png" class="bg-white p-1 rounded-full w-8">
+            </div>
+        </div>
+        <!-- bottom nav  -->
+        <div class="flex justify-between py-4 px-50 items-center">
+            <!-- logo  -->
+            <h1 class="font-bold text-3xl text-blue-500">Travel<span class="text-black">sy</span></h1>
+            <!-- links and cta  -->
+            <div class="flex gap-4 items-center">
+                <a href="#" class="hover:underline hover:text-blue-500">Home</a>
+                <a href="#About" class="hover:underline hover:text-blue-500">About Us</a>
+                <a href="#Host" class="hover:underline hover:text-blue-500">Host A Venue</a>
+                <a href="#Hotels" class="hover:underline hover:text-blue-500">Hotels</a>
+                <a href="#Blog" class="hover:underline hover:text-blue-500">Blog</a>
+                <button>
+                    <img src="/assets/icons/search.png" width="40">
+                </button>
+                <button class="bg-blue-400 flex items-center px-4 py-2 rounded-2xl font-bold text-white gap-2">Contact
+                    Us <img src="/assets/icons/Group.png"></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section  -->
+    <header class="grid grid-cols-2 px-50 gap-12 items-center h-[80vh]">
+        <div class="space-y-6">
+            <h2 class="text-2xl ">Relax & Enjoy The Occasion</h2>
+            <h1 class="font-black text-5xl">Choose <span class="text-blue-500">Travelsy</span> To Book Your Hotel</h1>
+            <p class="text-lg">Lorem ipsum dolor sit amet consectetur. Hac consequat hac arcu sed. Lectus ante ut in
+                mattis ornare
+                commodo nisi. Tortor tincidunt fames quam fusce convallis eget pulvinar.</p>
+            <button class="bg-blue-400 flex items-center px-4 py-2 rounded-2xl font-bold text-white gap-2">Make
+                Reservation <img src="/assets/icons/uis_calender.png"></button>
+        </div>
+        <div class="flex gap-4 items-center relative">
+            <div class="space-y-4">
+                <img src="assets/images/Rectangle 14323.png">
+                <img src="assets/images/Rectangle 14324.png">
+            </div>
+            <img src="assets/images/Rectangle 14325.png" class="h-max">
+            <img src="assets/images/Group 8742.png" class="absolute left-42 bottom-38">
+        </div>
+    </header>
+    <section class="px-50 py-20 flex items-center justify-center">
+        <div class="px-8 py-6 [box-shadow:2px_2px_20px_#FEFEFA,-2px_-2px_40px_#6767] w-max rounded-full flex gap-8">
+            <input placeholder="Type of Venue*"
+                class="border border-blue-500 px-4 py-2 rounded-full placeholder:font-semibold">
+            <input placeholder="Type of Venue*"
+                class="border border-blue-500 px-4 py-2 rounded-full placeholder:font-semibold">
+            <input placeholder="Type of Venue*"
+                class="border border-blue-500 px-4 py-2 rounded-full placeholder:font-semibold">
+            <button class="bg-blue-400 flex items-center px-4 py-2 rounded-2xl font-bold text-white gap-2">Search <img
+                    src="/assets/icons/arrow.png"></button>
+        </div>
+    </section>
+</body>
+
+</html>
